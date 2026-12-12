@@ -1,0 +1,3 @@
+[submodule "src/external/profilo/src"]
+	path = src/external/profilo/src
+	url = https://github.com/facebookarchive/profilo.git

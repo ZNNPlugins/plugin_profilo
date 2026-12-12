@@ -1,0 +1,7 @@
+[
+  {
+    "path": "src/external/profilo/src",
+    "url": "https://github.com/facebookarchive/profilo.git",
+    "commit": "5a66b9372c137be036403d9c6f89a57ce4111d0a"
+  }
+]
