@@ -1,0 +1,19 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_profilo/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "plt": "https://github.com/ZNNPlugins/plugin_profilo/releases/download/v0.1.0/libplt_profilo-arm64-v8a.so"
+    },
+    "armeabi-v7a": {
+      "plt": "https://github.com/ZNNPlugins/plugin_profilo/releases/download/v0.1.0/libplt_profilo-armeabi-v7a.so"
+    },
+    "x86": {
+      "plt": "https://github.com/ZNNPlugins/plugin_profilo/releases/download/v0.1.0/libplt_profilo-x86.so"
+    },
+    "x86_64": {
+      "plt": "https://github.com/ZNNPlugins/plugin_profilo/releases/download/v0.1.0/libplt_profilo-x86_64.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
